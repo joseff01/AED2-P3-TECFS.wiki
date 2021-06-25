@@ -17,3 +17,5 @@ Se definieron los métodos `to_json(json &j, const List<U> &l)` y `from_json(con
 El deconstructor de la lista llama el método _clear_ de esta, este método vacía la lista completamente dealocando toda la memoria de cada nodo, de esta manera al utilizar la lista no hay que preocuparse del manejo de memoria y se asegura de que esta sea segura en términos de memoria.
 
 ## Ejemplos de uso
+
+# Huffman Tree
