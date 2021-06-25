@@ -1,11 +1,11 @@
-Para este proyecto se desarrolló una lista enlazada, llamada List
+Para este proyecto se reutilizó una versión actualizada de la lista enlazada llamada _**List**_ creada para el proyecto 2.
 
 # List
 
 ## Aspectos técnicos
 
 ### Tipo de lista enlazada
-List es una lista doblemente enlazada lo cual facilita operaciones de acceso, inserción y de borrar elementos al final de la lista. De esta manera puede ser utilizada como stack, aunque igual permito cualquier uso que se le desee darle (como queue o sin estructura específica).
+List es una lista doblemente enlazada lo cual facilita operaciones de acceso, inserción y de borrar elementos al final de la lista. De esta manera puede ser utilizada como stack, aunque igual permite cualquier uso que se le desee darle (como queue o sin estructura específica).
 
 ### Copy constructor y operator=
 Se le hizo overload al copy constructor y al operador de asignación '=' de manera que si estos son utilizados para asignar una lista a otra lista se genera un **deep copy**. Esto hace que sea más sencillo para el usuario no solo crear copias de la lista sino evita errores donde se tengan varios punteros accesando la misma dirección de memoria y cambiándola por lados diferentes.
@@ -15,3 +15,5 @@ Se definieron los métodos `to_json(json &j, const List<U> &l)` y `from_json(con
 
 ### Deconstructor
 El deconstructor de la lista llama el método _clear_ de esta, este método vacía la lista completamente dealocando toda la memoria de cada nodo, de esta manera al utilizar la lista no hay que preocuparse del manejo de memoria y se asegura de que esta sea segura en términos de memoria.
+
+## Ejemplos de uso
