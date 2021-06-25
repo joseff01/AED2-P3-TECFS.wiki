@@ -41,3 +41,28 @@ Huffman tree es un tipo de arbol binario que funciona para comprimir y descompri
 También se definieron los métodos `to_json(json &j, const List<U> &l)` y `from_json(const json &j, List<U> &l)` en esta clase. Esto para fácil manejo de los árboles en formato json para ser enviado a través de los sockets y que los diferentes elementos del sistema puedan descomprimir la información comprimida que reciben.
 
 ## Ejemplos de uso
+Para obtener el árbol y utilizarlo para descomprimir datos, siempre se sigue un procedimiento parecido al ejemplificado aquí:
+```cpp
+// Se comprime el string de ejemplo "abcdefaaaa"
+Huffman huff("abcdefaaaa");
+
+// Se obtiene la raíz del árbol
+LeafNode *root = huff.getDecodeTree();
+
+// Se obtiene el mensaje codificado
+std::string encodedMsg = huff.getEncodedMsg();
+
+// El árbol se convierte a json recursivamente
+json j = *root;
+
+// Se inicializa la variable deco para la decodificación
+string x = "";
+string *deco = &x;
+
+// Se obtiene el árbol del json
+LeafNode tree = j.get<LeafNode>();
+
+Huffman::decode(&tree, encodedMsg, deco);
+
+std::cout << *deco; // "abcdefaaaa"
+```
