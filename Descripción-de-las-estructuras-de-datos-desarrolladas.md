@@ -1,6 +1,6 @@
 Para este proyecto se desarrolló una lista enlazada, llamada List
 
-#List
+# List
 
 ## Aspectos técnicos
 
