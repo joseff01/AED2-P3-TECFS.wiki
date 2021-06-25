@@ -3,5 +3,7 @@
 
 ## BubbleSort
 
+## Calculo de Paridad
+
 
 
