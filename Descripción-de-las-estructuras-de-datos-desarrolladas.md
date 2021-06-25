@@ -19,3 +19,5 @@ El deconstructor de la lista llama el método _clear_ de esta, este método vac�
 ## Ejemplos de uso
 
 # Huffman Tree
+### Tipo de Arbol Binario
+Huffman tree es un tipo de arbol binario que funciona para comprimir y descomprimir un string de datos. Este se crea con base a un string original y es capaz de descomrpimir el mensaje comprimido previamente. 
