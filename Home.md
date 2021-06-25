@@ -1,7 +1,7 @@
 ***
 ![](https://i.imgur.com/9NtsTNP.png)
 ***
-# Proyecto#1 
+# Proyecto III 
 Ingeniería en Computadores
 
 Algoritmos y Estructuras de Datos II
