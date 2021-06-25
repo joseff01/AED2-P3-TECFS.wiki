@@ -9,12 +9,12 @@ El lenguaje que se utiliza para desarrollar el proyecto es C++ junto con las bib
 
 ## Implantación de elementos del curso CE1103
 
-Para el desarrollo del proyecto se utilizará las siguientes practicas de programación:
+Para el desarrollo del proyecto se desarrollará:
 
-* Implementación de RAID 5
+* La implementación de un sistema de archivos con RAID 5
+* La implementación de algoritmos de compresión sin pérdida de datos
+* La conexión de aplicaciones por medio de un sistema de server/clients por medio de sockets 
+* La implementación de algoritmos de ordenamiento
 * Patrones de diseño
-* Manejo de memoria
-* Implementación de algoritmos de ordenamiento
-* Implementación de algoritmos de compresión sin pérdida de datos
 
-Para la planificación y modelización del pryecto se utilizó Azure Devops.
+Para la planificación y administración del proyecto se utilizó Azure Devops.
