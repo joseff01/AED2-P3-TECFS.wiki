@@ -1,9 +1,8 @@
-## Huffman
+## Calculo de Paridad
 
+## Huffman
 
 ## BubbleSort
 
-## Calculo de Paridad
-
-
+## Guardado y Recuperación de datos de los Disk Nodes:
 
