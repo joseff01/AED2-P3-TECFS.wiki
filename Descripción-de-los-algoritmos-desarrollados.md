@@ -1,7 +1,7 @@
-##Huffman
+## Huffman
 
 
-##BubbleSort
+## BubbleSort
 
 
 
