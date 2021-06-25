@@ -3,6 +3,18 @@ Mediante este algoritmo se puede realizar la compresion o descompresion se un da
 
 ## BubbleSort
 BubbleSort es un algoritmo que ordena numeros de menor a mayor con respecto a como se ingresan los valores. Se utiliza este algoritmo ya que ademas de ser de los algoritmos más faciles de implementar tiene ciertas caracteristicas vitales para el programa. Como BubbleSort unicamente acomoda los numeros de menor a mayor y conforme ingresan los valores este algorimto ordena correctamente la lista de caracteres de acuerdo a lo necesario para el algoritmo de Huffman. 
+```c++
+ProcessNode* arr[len]; //arr[] = {3,1,2}
+
+while(n!= nullptr)
+{
+    arr[counter] = n;
+    n= n->next;
+    counter++;
+}
+
+bubbleSort(arr,len); // arr[] = {1,2,3}
+```
 
 ## Calculo de Paridad
 
