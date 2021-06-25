@@ -1,5 +1,5 @@
 # Descripción del problema
-Mediante este proyecto se pretende crear un sistema de archivos basado en registros semejantes a una base de datos NoSQL. Este sistema se llama **TEC File System (TECFS)** el cual se encuentra construido mediante una arquitectura distribuida conocida como **"Shared Disk Architecture"** . 
+Mediante este proyecto se pretende crear un sistema de archivos basado en registros semejantes a una base de datos NoSQL. Este sistema se llama **TEC File System (TECFS)** el cual se encuentra construido mediante una arquitectura distribuida conocida como **"Shared Disk Architecture"** . Para este se diseñará un **_file system_** aplicando el sistema RAID 5 en un sistema de 5 _"discos duros"_ que son representados por carpetas, los cuales van a ser administrados por los llamados **_Disk Nodes_**
 
 ## Aspectos técnicos del proyecto
 El lenguaje que se utiliza para desarrollar el proyecto es C++ junto con las bibliotecas externas:
