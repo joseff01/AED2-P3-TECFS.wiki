@@ -18,6 +18,21 @@ El deconstructor de la lista llama el método _clear_ de esta, este método vac�
 
 ## Ejemplos de uso
 
+El ControllerNode emplea el uso de Lists ampliamente para realizar operaciones como la división de los datos en los diferentes discos y luego los contenidos divididos son guardados temporalmente como se muestra en el siguiente ejemplo de código.
+```cpp
+// Convert contents to binary
+std::string binContents = letters2bin(fileContents);
+
+List<std::string> stringDivs;
+
+// Dividir en 4
+int lengthFourth = binContents.length() / 4;
+for (int i = 0; i < 4; i++)
+{
+    stringDivs.push_back(binContents.substr(i * lengthFourth, lengthFourth));
+}
+```
+
 # Huffman Tree
 ### Tipo de Arbol Binario
 Huffman tree es un tipo de arbol binario que funciona para comprimir y descomprimir un string de datos. Este se crea con base a un string original y es capaz de descomrpimir el mensaje comprimido previamente. 
