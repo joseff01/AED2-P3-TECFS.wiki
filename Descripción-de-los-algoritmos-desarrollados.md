@@ -1,6 +1,8 @@
 ## Huffman
+Mediante este algoritmo se puede realizar la compresion o descompresion se un dato. Este algoritmo tiene como parametro un string,  al string se le calclula la frecuencia de apracicion de los caracteres dentro del string y luego es ordenado de menos frecuencia a mayor frecuencia. Por ultimo, mediante esta lista de frecuencia se crea el arbol binario de huffman que mediante este se relaciona el caracter con un codigo binario. Para Codificar y decodificar se utiliza el arbol de huffman. 
 
 ## BubbleSort
+BubbleSort es un algoritmo que ordena numeros de menor a mayor con respecto a como se ingresan los valores. Se utiliza este algoritmo ya que ademas de ser de los algoritmos más faciles de implementar tiene ciertas caracteristicas vitales para el programa. Como BubbleSort unicamente acomoda los numeros de menor a mayor y conforme ingresan los valores este algorimto ordena correctamente la lista de caracteres de acuerdo a lo necesario para el algoritmo de HUffman. 
 
 ## Calculo de Paridad
 
