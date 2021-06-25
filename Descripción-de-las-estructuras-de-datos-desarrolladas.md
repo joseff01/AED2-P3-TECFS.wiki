@@ -36,3 +36,8 @@ for (int i = 0; i < 4; i++)
 # Huffman Tree
 ### Tipo de Arbol Binario
 Huffman tree es un tipo de arbol binario que funciona para comprimir y descomprimir un string de datos. Este se crea con base a un string original y es capaz de descomrpimir el mensaje comprimido previamente. 
+
+### Conversión a JSON
+También se definieron los métodos `to_json(json &j, const List<U> &l)` y `from_json(const json &j, List<U> &l)` en esta clase. Esto para fácil manejo de los árboles en formato json para ser enviado a través de los sockets y que los diferentes elementos del sistema puedan descomprimir la información comprimida que reciben.
+
+## Ejemplos de uso
