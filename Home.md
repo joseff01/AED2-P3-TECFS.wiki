@@ -11,10 +11,10 @@ El lenguaje que se utiliza para desarrollar el proyecto es C++ junto con las bib
 
 Para el desarrollo del proyecto se utilizará las siguientes practicas de programación:
 
-* Implementacion de RAID levels
+* Implementación de RAID 5
 * Patrones de diseño
 * Manejo de memoria
-*Implementacion de algorimtos de ordenamiento
-*Implementacion de algoritmos de codificación
+* Implementación de algoritmos de ordenamiento
+* Implementación de algoritmos de compresión sin pérdida de datos
 
 Para la planificación y modelización del pryecto se utilizó Azure Devops.
